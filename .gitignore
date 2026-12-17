@@ -1,0 +1,54 @@
+# ---------------- 运行数据（绝不能提交）----------------
+data/
+logs/
+backups/
+native/
+wire-backup/
+capture/*
+!capture/README.md
+serve.pid
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.log.1
+
+# 设备指纹与密钥（每台机器不同，由首次启动自动生成）
+qimei36.txt
+marvis_appkey.txt
+client_keys.txt
+
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---------------- 打包产物 ----------------
+*.tar.gz
+*.zip
+dist/
+build/
+
+# ---------------- 编辑器 / 系统 ----------------
+.vscode/
+.idea/
+.obsidian/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------- 测试残留 ----------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------------- 本地临时文件 ----------------
+tmp/
+temp/
+*.tmp
